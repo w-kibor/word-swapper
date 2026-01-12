@@ -13,7 +13,7 @@
     if (node.nodeType !== Node.TEXT_NODE) return;
     const original = node.nodeValue;
     if (!original || !AI_TEST.test(original)) return;
-    node.nodeValue = original.replace(AI_REPLACE, '✨ Magic ✨');
+    node.nodeValue = original.replace(AI_REPLACE, ' Magic');
   }
 
   function walk(node) {

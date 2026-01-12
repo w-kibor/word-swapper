@@ -1,6 +1,6 @@
 # Word Swapper (Chrome Extension, MV3)
 
-Replaces the word "AI" with "✨ Magic ✨" on webpages using a content script and keeps changes applied as pages update dynamically via a MutationObserver.
+Replaces the word "AI" with " Magic " on webpages using a content script and keeps changes applied as pages update dynamically via a MutationObserver.
 
 ## Files
 - `manifest.json`: Manifest V3 with a content script that runs on `<all_urls>` at `document_idle`.
